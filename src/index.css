@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #0a0e1a;
+    color: #e2e8f0;
+    font-family: "Nunito", sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: "Rajdhani", sans-serif;
+  }
+
+  input,
+  textarea,
+  select {
+    background-color: #0f1526;
+    color: #e2e8f0;
+    color-scheme: dark;
+  }
+
+  input::placeholder,
+  textarea::placeholder {
+    color: #4b5563;
+  }
+
+  select option {
+    background-color: #0f1526;
+    color: #e2e8f0;
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  select:-webkit-autofill {
+    -webkit-box-shadow: 0 0 0 1000px #0f1526 inset;
+    -webkit-text-fill-color: #e2e8f0;
+    caret-color: #e2e8f0;
+  }
+}
+
+@layer utilities {
+  .vidrio {
+    background: rgba(15, 21, 38, 0.8);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(46, 81, 162, 0.2);
+  }
+
+  .scrollbar-delgado {
+    scrollbar-width: thin;
+    scrollbar-color: #2E51A2 #0f1526;
+  }
+
+  .scrollbar-delgado::-webkit-scrollbar {
+    width: 5px;
+  }
+
+  .scrollbar-delgado::-webkit-scrollbar-track {
+    background: #0f1526;
+  }
+
+  .scrollbar-delgado::-webkit-scrollbar-thumb {
+    background-color: #2E51A2;
+    border-radius: 3px;
+  }
+}
+
+dialog {
+  border: none;
+  padding: 0;
+  background: transparent;
+}
+
+dialog::backdrop {
+  background: rgba(5, 8, 20, 0.88);
+  backdrop-filter: blur(3px);
+}
